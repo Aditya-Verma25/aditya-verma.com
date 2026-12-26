@@ -22,7 +22,7 @@ export const Hero = () => {
           className="inline-flex items-center gap-2.5 font-sans text-xs md:text-sm font-semibold tracking-wide text-foreground bg-primary/10 border border-primary/25 px-4 py-2 rounded-full mb-12 shadow-sm"
         >
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          <span>Open to Summer 2027 Software Engineering Internships</span>
+          <span>Open to Summer 2027 Software Engineering & Product Internships</span>
         </motion.div>
 
         {/* Title */}
@@ -97,7 +97,7 @@ export const Hero = () => {
             {/* Direct High-Visibility Contact & Profile Links */}
             <div className="flex flex-col gap-2.5 pt-2">
               <a
-                href="https://github.com/aditya-verma25"
+                href="https://github.com/Aditya-Verma25"
                 target="_blank"
                 rel="noreferrer"
                 className="group flex items-center justify-between px-6 py-3.5 rounded-xl bg-secondary/30 text-foreground hover:bg-secondary/60 hover:border-primary/50 border border-border/70 font-sans font-medium text-sm transition-all"
@@ -105,7 +105,7 @@ export const Hero = () => {
                 <div className="flex items-center gap-3">
                   <Github className="w-4.5 h-4.5 text-muted-foreground group-hover:text-primary transition-colors" />
                   <span>GitHub</span>
-                  <span className="text-xs font-mono font-normal text-muted-foreground">/aditya-verma25</span>
+                  <span className="text-xs font-mono font-normal text-muted-foreground">/Aditya-Verma25</span>
                 </div>
                 <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>

@@ -1,6 +1,6 @@
 # Aditya Verma — Personal Portfolio
 
-Hey! I'm **Aditya Verma**, a Computer Science student at the **University of Maryland, College Park** (Class of 2028) on the Machine Learning track.
+Hey! I'm **Aditya Verma**, a Computer Science student at the **University of Maryland, College Park** (Class of 2028, expected May 2028) on the Machine Learning track. GPA: 3.66/4.00 · President's Scholarship · Dean's List.
 
 This repository contains the source code for my personal portfolio website. I built it to showcase my projects, software engineering background, backend microservices, and community work.
 
@@ -27,10 +27,18 @@ This repository contains the source code for my personal portfolio website. I bu
 
 ## Experience & Leadership
 
-- **Software Engineering Intern** @ **TinyMedic** — Engineered patient portal UI components and Spring Boot REST API microservices, enabling secure medical record access across 100+ rural hospitals.
+- **Frontend Engineer** @ **Enosys.ai × App Dev @ UMD** (Sep–Dec 2026) — Built React/TypeScript Schedule Builder features (2,400+ lines) with scheduling conflict detection; shipped 4 merged PRs with 59 targeted tests.
+
+- **Software Engineering Intern** @ **TinyMedic** (Jun–Aug 2025) — Engineered patient portal UI components and Spring Boot REST API microservices, enabling secure medical record access across 100+ rural hospitals.
 - **Founder & Lead Developer** @ **FutureReady Prep** — Developed a full-stack admissions guidance platform using React, TypeScript, and Vite, driving a 445% MAU increase via targeted SEO and organic acquisition.
-- **Director of Professional Development** @ **Product Space UMD** — Spearheaded technical workshops, resume reviews, and product strategy roadmapping for 50+ UMD chapter members.
+- **Director of Professional Development** @ **Product Space @ UMD** — Spearheaded technical workshops, resume reviews, and product strategy roadmapping for 50+ UMD chapter members.
 - **Volunteer** @ **Terps Against Hunger** — Packaged thousands of nutritious, non-perishable meals during campus-wide drives for food-insecure families across Maryland.
+
+---
+
+## Published Research
+
+- **Chessboard State Detection Using Computer Vision** — Python/OpenCV/RANSAC/CNN pipeline published in the *Research Archive of Rising Scholars*. DOI: [10.58445/rars.1270](https://doi.org/10.58445/rars.1270)
 
 ---
 
@@ -58,4 +66,4 @@ Open <a href="http://localhost:8080" target="_blank" rel="noopener noreferrer">h
 
 - **Email:** <a href="mailto:adityavermaus@outlook.com" target="_blank" rel="noopener noreferrer">adityavermaus@outlook.com</a>
 - **LinkedIn:** <a href="https://linkedin.com/in/adityaverma25" target="_blank" rel="noopener noreferrer">linkedin.com/in/adityaverma25</a>
-- **GitHub:** <a href="https://github.com/aditya-verma25" target="_blank" rel="noopener noreferrer">github.com/aditya-verma25</a>
+- **GitHub:** <a href="https://github.com/Aditya-Verma25" target="_blank" rel="noopener noreferrer">github.com/Aditya-Verma25</a>
