@@ -4,15 +4,15 @@ import { SectionLabel } from "./SectionLabel";
 const roles = [
   {
     org: "Enosys.ai × App Dev @ UMD",
-    when: "Sep 2026 – Present",
+    when: "Sep 2026 – Dec 2026",
     type: "Frontend Engineer",
     title: "Frontend Engineer",
     points: [
-      "Developing full-stack features for My Academic Planner (MAP) using React, TypeScript, Python, and Supabase/PostgreSQL, integrating REST APIs and semester-specific course data into interactive academic planning workflows.",
-      "Engineering drag-and-drop scheduling, conflict detection, and AI-powered features using the Anthropic API.",
-      "Collaborating with Git and GitHub, Docker Compose for containerized development, and automated testing.",
+      "Built React/TypeScript Schedule Builder features for My Academic Planner (MAP) across 2,400+ lines of code, integrating semester-specific course data into interactive academic planning workflows.",
+      "Implemented scheduling conflict detection and drag-and-drop planning interactions.",
+      "Shipped 4 merged pull requests with 59 targeted tests covering scheduling logic.",
     ],
-    tags: ["React", "TypeScript", "Python", "Supabase", "PostgreSQL", "Anthropic API", "Docker"],
+    tags: ["React", "TypeScript", "Conflict Detection", "Automated Testing", "GitHub"],
   },
   {
     org: "FutureReady College & Career Prep",
@@ -28,7 +28,7 @@ const roles = [
   },
   {
     org: "TinyMedic",
-    when: "Summer 2025",
+    when: "Jun 2025 – Aug 2025",
     type: "Internship · Remote",
     title: "Software Engineering Intern",
     points: [
@@ -39,7 +39,7 @@ const roles = [
     tags: ["Java", "Spring Boot", "REST APIs", "JavaScript", "HTML/CSS"],
   },
   {
-    org: "Product Space UMD",
+    org: "Product Space @ UMD",
     when: "Oct 2025 – Present",
     type: "Leadership · On-site",
     title: "Director of Professional Development",

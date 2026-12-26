@@ -46,7 +46,7 @@ export const About = () => {
               My experience ranges from developing patient portal APIs and Spring Boot services at <strong className="font-medium">TinyMedic</strong> to building flagship SaaS products and leading educational tech platforms.
             </p>
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground pt-4 border-t hairline">
-              <span className="text-primary">//</span> Seeking Summer 2027 internships — Software Engineering (SWE), Backend, or AI/ML
+              <span className="text-primary">//</span> Seeking Summer 2027 internships — Software Engineering (SWE), Product, Backend, or AI/ML
             </p>
           </motion.div>
         </div>
